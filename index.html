@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Pruebas de Amazon Connect</title>
+</head>
+<body>
+    <h1>¡Bienvenido!</h1>
+    <p>Esta es mi primera página de prueba para el widget de voz de Amazon Connect.</p>
+    <p>El icono de llamada debería aparecer en la esquina inferior.</p>
+
+    <script type="text/javascript">
+      (function(w, d, x, id){
+        s=d.createElement('script');
+        s.src='https://rodcode-instance.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+        s.async=1;
+        s.id=id;
+        d.getElementsByTagName('head')[0].appendChild(s);
+        w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+      })(window, document, 'amazon_connect', 'b5927795-d9a2-41fe-8774-82412dfc3f08');
+      amazon_connect('styles', { iconType: 'VOICE', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+      amazon_connect('snippetId', 'QVFJREFIaGd3azZ2UUJrWFFOZGpBWHBPNndFSlRqYk4yLzRtc1ZFclBVSmZpU0hvNHdFekIvakpjV1VKZTFwc1E3Q0VkeGhtQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNUnYyR2QwdlJNTTlHczJqdUFnRVFnQ3N0bjFNNzcyYXZQQitZSkIwc3dkUHE5SmdJSm1lbzRNL2N4MCt0WmFsTWlERnpNdW01b0hmc01HQms6OllkbkgrVmpBQ3dWdnJXNStoSXJ2Qm5QKzE4NGpMR2ZCMWJaR3NxTTY1TzZoRDFnaWkzamhONURzVVRTbDJsTEhaM1ZOSXhPUFo1dldlOEJ0dXZzTmFoaDNhTXYycThiVlNkSTNQT2R3QzJyOWxjcGt3NHN1TGpGSnFGclVVQmFGM2J5TVJlQUJCRzNqNERidw84cHM5b2R0Y3lPTVdRQT0=');
+      amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+    </script>
+    </body>
+</html>
